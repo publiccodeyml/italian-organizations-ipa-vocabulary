@@ -9,7 +9,9 @@ IndicePA open data feed.
 
 ## Format
 
-`ipa-codes.txt`: one URN per line, lowercase, sorted
+`ipa-codes.txt`: one URN per line, sorted. Codes keep the spelling
+IndicePA uses, so some have uppercase letters (for example
+`urn:x-italian-pa:00L7M4KW`). Compare codes without regard to case.
 
 ## License
 
