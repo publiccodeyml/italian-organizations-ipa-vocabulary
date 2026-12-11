@@ -3274,7 +3274,6 @@ urn:x-italian-pa:aspmvarc
 urn:x-italian-pa:aspnr_
 urn:x-italian-pa:aspol
 urn:x-italian-pa:asppe
-urn:x-italian-pa:asppp_mo
 urn:x-italian-pa:asppr
 urn:x-italian-pa:asppu
 urn:x-italian-pa:asprcr
@@ -11381,7 +11380,6 @@ urn:x-italian-pa:carsc
 urn:x-italian-pa:carscpa
 urn:x-italian-pa:cas
 urn:x-italian-pa:casa
-urn:x-italian-pa:casad_0
 urn:x-italian-pa:casam
 urn:x-italian-pa:casi
 urn:x-italian-pa:casil
