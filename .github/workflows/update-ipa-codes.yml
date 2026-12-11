@@ -17,12 +17,18 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
 
       - name: Download IPA codes
+        shell: bash
         run: |
-          curl -sL 'https://www.indicepa.gov.it/public-services/opendata-read-service.php?dstype=FS&filename=amministrazioni.txt' \
-            | tail -n +2 \
-            | cut -f1 \
-            | LC_COLLATE=C sort \
-            | sed 's/^/urn:x-italian-pa:/' > ipa-codes.txt
+          curl -fsSL 'https://www.indicepa.gov.it/public-services/opendata-read-service.php?dstype=FS&filename=amministrazioni.txt' \
+            | awk -F '\t' -v old="$(wc -l < ipa-codes.txt)" '
+                NR == 1 { next }
+                $1 !~ /^[A-Za-z0-9_]+$/ { invalid = 1; exit }
+                { print "urn:x-italian-pa:" $1 }
+                END { exit (invalid || NR - 1 < int(old * 9 / 10)) }
+              ' \
+            | LC_COLLATE=C sort > "$RUNNER_TEMP/ipa-codes.txt"
+
+          mv "$RUNNER_TEMP/ipa-codes.txt" ipa-codes.txt
 
       - uses: peter-evans/create-pull-request@5e914681df9dc83aa4e4905692ca88beb2f9e91f # v7
         id: create-pr
