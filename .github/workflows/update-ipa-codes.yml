@@ -14,7 +14,7 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4
 
       - name: Download IPA codes
         run: |
@@ -24,7 +24,7 @@ jobs:
             | LC_COLLATE=C sort \
             | sed 's/^/urn:x-italian-pa:/' > ipa-codes.txt
 
-      - uses: peter-evans/create-pull-request@5e914681df9dc83aa4e4905692ca88beb2f9e91f # v7
+      - uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v7
         id: create-pr
         with:
           commit-message: "chore: update ipa-codes.txt"
