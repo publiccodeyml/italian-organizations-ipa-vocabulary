@@ -16523,7 +16523,6 @@ urn:x-italian-pa:istsc_crpc02000a
 urn:x-italian-pa:istsc_crpm02000e
 urn:x-italian-pa:istsc_crps01000v
 urn:x-italian-pa:istsc_csic80200t
-urn:x-italian-pa:istsc_csic80900l
 urn:x-italian-pa:istsc_csic81000r
 urn:x-italian-pa:istsc_csic81100l
 urn:x-italian-pa:istsc_csic81200c
