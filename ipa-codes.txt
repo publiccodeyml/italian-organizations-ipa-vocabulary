@@ -13391,7 +13391,6 @@ urn:x-italian-pa:edpp_108
 urn:x-italian-pa:edprn
 urn:x-italian-pa:edrg
 urn:x-italian-pa:edrp
-urn:x-italian-pa:edrts
 urn:x-italian-pa:edru
 urn:x-italian-pa:edsa
 urn:x-italian-pa:eerid
